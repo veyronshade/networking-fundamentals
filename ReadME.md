@@ -9,6 +9,7 @@ Topics will gradually expand from networking fundamentals to packet analysis, Wi
 
 ## Roadmap Progress
 | Week | Topic | Status |
+|------|-------|--------|
 |Week 1|	Communication Protocols, OSI Model, Client-Server Model|	✅ Completed|
 
 
