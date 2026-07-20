@@ -97,11 +97,11 @@ Ethernet carries the packet inside a frame across the local link
 - **Network Access/Data Link:** Which interface should receive the frame on this local link?
 - **Physical:** How are the bits transmitted through the medium?
 
-## 9. Quick Interview Answer
+## 9. OSI vs TCP/IP Model Simple Explanation
 
 > The OSI model is a seven-layer reference model that separates networking functions in detail. The TCP/IP model is the practical four-layer model used to organize the protocols of modern network and internet communication. OSI layers 5–7 map to TCP/IP Application, OSI 4 maps to Transport, OSI 3 maps to Internet, and OSI layers 1–2 map to Network Access.
 
-## 10. Memory Check
+## 10. Self Testing Questions
 
 1. Which three OSI layers are combined into TCP/IP Application?
 2. Which two OSI layers are combined into TCP/IP Network Access?
